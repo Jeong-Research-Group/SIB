@@ -4,7 +4,7 @@ This repository contains crystal structures and computational data generated and
 
 ## Screening Workflow
 
-
+![Screening workflow](figures/screening_workflow.png)
 
 Candidate structures were generated using MatterGen and subsequently screened through multiple stages based on structural stability, predicted electronic properties, oxidation states, electrochemical properties, mechanical properties, and DFT calculations.
 
